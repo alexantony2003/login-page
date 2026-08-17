@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "hbs": "^4.2.1",
+    "nocache": "^4.0.0"
+  }
+}
